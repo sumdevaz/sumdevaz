@@ -1,0 +1,51 @@
+<svg width="854" height="200" viewBox="0 0 854 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b27" />
+      <stop offset="50%" stop-color="#24283b" />
+      <stop offset="100%" stop-color="#3b4261" />
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70a5fd" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#bf91f3" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdae" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#70a5fd" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0.25" />
+    </linearGradient>
+    <clipPath id="rounded">
+      <rect width="854" height="200" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+  <style>
+    .title {
+      font: 700 42px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      fill: #ffffff;
+      letter-spacing: 0.5px;
+    }
+    .subtitle {
+      font: 500 17px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      fill: #70a5fd;
+      letter-spacing: 1px;
+    }
+    .w1 { animation: drift 9s ease-in-out infinite alternate; }
+    .w2 { animation: drift2 12s ease-in-out infinite alternate; }
+    @keyframes drift {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-36px); }
+    }
+    @keyframes drift2 {
+      0% { transform: translateX(-28px); }
+      100% { transform: translateX(18px); }
+    }
+  </style>
+  <g clip-path="url(#rounded)">
+    <rect width="854" height="200" fill="url(#bg)" />
+    <path class="w1" d="M-40 148 Q 140 105, 320 148 T 680 148 T 940 148 L 940 220 L -40 220 Z" fill="url(#wave1)" />
+    <path class="w2" d="M-40 165 Q 180 128, 380 165 T 760 165 T 960 165 L 960 220 L -40 220 Z" fill="url(#wave2)" />
+    <text x="50%" y="88" text-anchor="middle" class="title">Famil Quliyev</text>
+    <text x="50%" y="122" text-anchor="middle" class="subtitle">Backend &amp; Bot Developer</text>
+  </g>
+</svg>
