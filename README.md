@@ -48,5 +48,4 @@
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=sumdevaz&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="sumdevaz GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumdevaz&layout=compact&theme=transparent&hide_border=true" alt="sumdevaz top languages" />
 </div>
